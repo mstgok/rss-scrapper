@@ -7,16 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>tr</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:41:50 +0000</lastBuildDate>
-    <item>
-      <title>1416 Bursları</title>
-      <link>https://www.cu.edu.tr/haber-detay/1416-burslari/</link>
-      <description>
-            &lt;p&gt;&lt;strong&gt;Yayın Tarihi:&lt;/strong&gt; 30 Ekim 2026 Cuma&lt;/p&gt;
-            &lt;p&gt;&lt;a href=&quot;https://www.cu.edu.tr/haber-detay/1416-burslari/&quot; target=&quot;_blank&quot;&gt;🔗 Duyuru Detayı İçin Tıklayınız &amp;raquo;&lt;/a&gt;&lt;/p&gt;
-            </description>
-      <guid isPermaLink="false">https://www.cu.edu.tr/haber-detay/1416-burslari/</guid>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 21:52:14 +0000</lastBuildDate>
     <item>
       <title>Ulusal Staj Programı 2027 Yılı Başvuruları Başladı</title>
       <link>https://www.cu.edu.tr/haber-detay/ulusal-staj-programi-2027-yili-basvurulari-basladi/</link>
@@ -135,13 +126,22 @@
       <guid isPermaLink="false">https://www.cu.edu.tr/haber-detay/2026-yili-akademik-tesvik-odenegi-surec-takvimi/</guid>
     </item>
     <item>
-      <title>2026 Yılı Akademik Teşvik Ödeneği Süreç Takvimi</title>
-      <link>https://www.cu.edu.tr/haber-detay/2026-yili-akademik-tesvik-odenegi-surec-takvimi/</link>
+      <title>02 Aralık 2026 tarihli ve 33448 Sayılı Resmi Gazetede Yayımlanan Öğretim Görevlisi Kadroları İçin Nihai Değerlendirme Tutanakları</title>
+      <link>https://www.cu.edu.tr/haber-detay/aralik2026nihaitutanaklar/</link>
       <description>
-            &lt;p&gt;&lt;strong&gt;Yayın Tarihi:&lt;/strong&gt; 25 Aralık 2026 Cuma&lt;/p&gt;
-            &lt;p&gt;&lt;a href=&quot;https://www.cu.edu.tr/haber-detay/2026-yili-akademik-tesvik-odenegi-surec-takvimi/&quot; target=&quot;_blank&quot;&gt;🔗 Duyuru Detayı İçin Tıklayınız &amp;raquo;&lt;/a&gt;&lt;/p&gt;
+            &lt;p&gt;&lt;strong&gt;Yayın Tarihi:&lt;/strong&gt; 28 Aralık 2026 Pazartesi&lt;/p&gt;
+            &lt;p&gt;&lt;a href=&quot;https://www.cu.edu.tr/haber-detay/aralik2026nihaitutanaklar/&quot; target=&quot;_blank&quot;&gt;🔗 Duyuru Detayı İçin Tıklayınız &amp;raquo;&lt;/a&gt;&lt;/p&gt;
             </description>
-      <guid isPermaLink="false">https://www.cu.edu.tr/haber-detay/2026-yili-akademik-tesvik-odenegi-surec-takvimi/</guid>
+      <guid isPermaLink="false">https://www.cu.edu.tr/haber-detay/aralik2026nihaitutanaklar/</guid>
+    </item>
+    <item>
+      <title>02 Aralık 2026 tarihli ve 33448 Sayılı Resmi Gazetede Yayımlanan Öğretim Görevlisi Kadroları İçin Nihai Değerlendirme Tutanakları</title>
+      <link>https://www.cu.edu.tr/haber-detay/aralik2026nihaitutanaklar/</link>
+      <description>
+            &lt;p&gt;&lt;strong&gt;Yayın Tarihi:&lt;/strong&gt; 28 Aralık 2026 Pazartesi&lt;/p&gt;
+            &lt;p&gt;&lt;a href=&quot;https://www.cu.edu.tr/haber-detay/aralik2026nihaitutanaklar/&quot; target=&quot;_blank&quot;&gt;🔗 Duyuru Detayı İçin Tıklayınız &amp;raquo;&lt;/a&gt;&lt;/p&gt;
+            </description>
+      <guid isPermaLink="false">https://www.cu.edu.tr/haber-detay/aralik2026nihaitutanaklar/</guid>
     </item>
   </channel>
 </rss>
